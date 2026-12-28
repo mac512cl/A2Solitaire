@@ -1,9 +1,9 @@
-# A2Solitaire 1.0: User Guide
+# A2Solitaire 1.0.1: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 28, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Solitaire-1.0-Manual.pdf`, comes with the disk images. OA is
+This is a short guide. The complete manual, `A2Solitaire-1.0.1-Manual.pdf`, comes with the disk images. OA is
 the Open Apple key (Command on a IIgs).
 
 ## Installation
@@ -24,7 +24,7 @@ On a hard disk you already have, copy the file A2SOL.SYSTEM to any folder.
 | Key | What it does | Key | What it does |
 |---|---|---|---|
 | OA-D | Deal | OA-O | Options |
-| OA-Z | Undo | OA-Q | Quit |
+| OA-Z | Undo, up to 20 moves | OA-Q | Quit |
 | Space | Cards from the deck | Escape | Menus with the keyboard |
 
 Without a mouse, press both Apple keys and Space: the arrow keys move the

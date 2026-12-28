@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.1 – 2026-12-28
+
+- Changed: Undo takes back up to 20 moves, one each time. Before, only the last one.
+- Fixed: on a machine without a clock, the first game could be the same every time. Quit now saves the state of the random numbers in A2SOL.OPTIONS.
+
 ## v1.0 – 2026-12-28
 
 The first version.

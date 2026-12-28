@@ -18,7 +18,7 @@ Every version is on the [Releases](../../releases) page, with what changed in it
 - **Rules of Windows 3.0**: draw one or three cards, with Standard, Vegas or no scoring.
 - **Timed game**, status bar and outline dragging. The options are saved on the disk.
 - **Six card backs.**
-- **Undo** for the last move.
+- **Undo** for up to 20 moves.
 - **Double click** to send a card to its suit.
 - **The cards jump off the table** when you win.
 - **Small and quick**: one file of 29K that loads completely into memory.
